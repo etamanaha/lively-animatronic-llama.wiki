@@ -13,7 +13,7 @@
 
 **Diff**: The difference in changes between two commits, or saved changes.  
 &emsp;```git diff HEAD~1``` Compares your current local working directory against the commit directly before your current one.  
-&emsp;```git diff HEAD~2```
+&emsp;```git diff HEAD~2``` Compares the last 2 changes.
 
 **Log**: Chronological record of all commits.
 
