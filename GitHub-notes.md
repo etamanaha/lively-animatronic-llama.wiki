@@ -11,8 +11,8 @@
 
 **Pull**: Fetches remote changes and immediately merges them into your current local code
 
-**Diff**: The difference in changes between two commits, or saved changes.
-&emsp;```git diff HEAD~1''' Compares your current local working directory against the commit directly before your current one
+**Diff**: The difference in changes between two commits, or saved changes.  
+&emsp;```git diff HEAD~1''' Compares your current local working directory against the commit directly before your current one.  
 &emsp;```git diff HEAD~2''' 
 
 **Log**: Chronological record of all commits.
