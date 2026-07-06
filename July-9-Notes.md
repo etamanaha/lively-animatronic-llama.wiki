@@ -142,8 +142,13 @@ Improving Language Understanding by Generative Pre-Training https://www.cs.ubc.c
 Language Models are Few-Shot Learners https://arxiv.org/pdf/2005.14165  
 Understanding the Context Window in RAG and Agentic RAG https://medium.com/@dewasheesh.rana/by-dewasheesh-rana-b8404b0acb85  
 
-## Agentic AI for science  
+## Agentic AI, machine learning for science  
 Evaluating agentic AI for biological discovery in autonomous and copilot settings https://pmc.ncbi.nlm.nih.gov/articles/PMC13278126/    
+Adverse outcome pathway-informed machine learning for predicting vascular toxicity of emerging organic pollutants https://pubs.rsc.org/em/article/28/4/1064/1236146/Adverse-outcome-pathway-informed-machine-learning  
+Machine learning prediction model combined with network toxicology analysis identifies potential cardiotoxic components and mechanisms among 741 pesticides https://www.sciencedirect.com/science/article/pii/S0160412025006117  
+Artificial Intelligence and Machine Learning Methods to Evaluate Cardiotoxicity following the Adverse Outcome Pathway Frameworks https://www.mdpi.com/2305-6304/12/1/87  
+
+
 ## AOPs
 Development and analysis of an adverse outcome pathway network for human neurotoxicity https://link.springer.com/article/10.1007/s00204-019-02551-1  
 Adverse outcome pathways for chemical toxicity and their applications to workers’ health: a literature review https://pmc.ncbi.nlm.nih.gov/articles/PMC7222038/  
