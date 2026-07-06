@@ -151,6 +151,8 @@ Users' Handbook supplement to the Guidance Document for developing and assessing
 Increasing Scientific Confidence in Adverse Outcome Pathways: Application of Tailored Bradford-Hill Considerations for Evaluating Weight of Evidence https://www.sciencedirect.com/science/article/pii/S0273230015000744  
 Agentic AI for literature reviews: The complete guide https://anara.com/blog/agentic-ai-for-literature-reviews
 
-# Make agent for literature review
+
+- Make agent for literature review
+- Make agent for discussion of differing topics
 
 
