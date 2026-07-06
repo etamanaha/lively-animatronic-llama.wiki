@@ -3,6 +3,8 @@
 # AOP overiew
 Gerald T. Ankley, Richard S. Bennett, Russell J. Erickson, Dale J. Hoff, Michael W. Hornung, Rodney D. Johnson, David R. Mount, John W. Nichols, Christine L. Russom, Patricia K. Schmieder, Jose A. Serrrano, Joseph E. Tietge, Daniel L. Villeneuve, <mark>Adverse outcome pathways: A conceptual framework to support ecotoxicology research and risk assessment, Environmental Toxicology and Chemistry</mark>, Volume 29, Issue 3, 1 March 2010, Pages 730–741, https://doi.org/10.1002/etc.34
 
+Article provides case examples
+
 <mark>Natural language processing</mark> in toxicology: Delineating adverse outcome pathways and guiding the application of new approach methodologies
 https://www.sciencedirect.com/science/article/pii/S266653442200023X?via%3Dihub
 
@@ -29,8 +31,11 @@ https://www.sciencedirect.com/science/article/pii/S266653442200023X?via%3Dihub
 # Agentic AI for science
 
 ## Co-Scientist agents
+
+Gottweis, J., Weng, WH., Daryin, A. et al. Accelerating scientific discovery with Co-Scientist. Nature (2026). https://doi.org/10.1038/s41586-026-10644-y
+
 Methods: https://www.nature.com/articles/s41586-026-10644-y#Sec22
-Supllementary Note: https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10644-y/MediaObjects/41586_2026_10644_MOESM1_ESM.pdf
+Supplementary Note: https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10644-y/MediaObjects/41586_2026_10644_MOESM1_ESM.pdf
 
 <mark>**Supervisor agent**</mark>: parses the user's natural language research goal and dynamically allocates resources to specialized worker agents within an asynchronous <mark>task queue</mark>
 - Periodically computes and writes to the context memory a comprehensive suite of statistics
@@ -116,7 +121,7 @@ Once the discussion has reached a point of sufficient depth [...]
 - Simplification 
 - Out-of-box thinking
 
-**Meta-review**: summarizes common patterns identified in reviews and scientific debates in the tounrment matches. Provides feedback to Reflection 
+**Meta-review**: summarizes common patterns identified in reviews and scientific debates in the tournament matches. Provides feedback to Reflection 
 
 Li, B., Saini, A.K., Hernandez, J.G. et al. Agentic AI and the rise of in silico team science in biomedical research. Nat Biotechnol 44, 711–725 (2026). https://doi.org/10.1038/s41587-026-03035-1
 
@@ -128,3 +133,24 @@ https://www.nature.com/articles/s41587-026-03035-1/figures/2
 - hypothesis generation
 - experimental design
 - data analysis
+
+# Other links
+
+## AI, LLMs, etc.  
+The GPT-3 Architecture, on a Napkin https://dugas.ch/artificial_curiosity/GPT_architecture.html  
+Improving Language Understanding by Generative Pre-Training https://www.cs.ubc.ca/~amuham01/LING530/papers/radford2018improving.pdf  
+Language Models are Few-Shot Learners https://arxiv.org/pdf/2005.14165  
+Understanding the Context Window in RAG and Agentic RAG https://medium.com/@dewasheesh.rana/by-dewasheesh-rana-b8404b0acb85  
+
+## Agentic AI for science  
+Evaluating agentic AI for biological discovery in autonomous and copilot settings https://pmc.ncbi.nlm.nih.gov/articles/PMC13278126/    
+## AOPs
+Development and analysis of an adverse outcome pathway network for human neurotoxicity https://link.springer.com/article/10.1007/s00204-019-02551-1  
+Adverse outcome pathways for chemical toxicity and their applications to workers’ health: a literature review https://pmc.ncbi.nlm.nih.gov/articles/PMC7222038/  
+Users' Handbook supplement to the Guidance Document for developing and assessing Adverse Outcome Pathways https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/02/users-handbook-supplement-to-the-guidance-document-for-developing-and-assessing-adverse-outcome-pathways_g17a284f/5jlv1m9d1g32-en.pdf  
+Increasing Scientific Confidence in Adverse Outcome Pathways: Application of Tailored Bradford-Hill Considerations for Evaluating Weight of Evidence https://www.sciencedirect.com/science/article/pii/S0273230015000744  
+Agentic AI for literature reviews: The complete guide https://anara.com/blog/agentic-ai-for-literature-reviews
+
+# Make agent for literature review
+
+
