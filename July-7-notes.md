@@ -40,36 +40,18 @@ Aubin Siewetcheu Toukak, Wenjie Gao, Shouqiang Wan, Ning Li, Guanyi Chen; <mark>
 - RDKit https://www.rdkit.org/ for
   - derive input features from Morgan fingerprints generated from SMILES*
 
----
-description: Performs literature reviews by using the appropriate retrieval, summarization, and critique skills.
-mode: primary
-temperature: 0.1
-permission:
-  edit: deny
-  bash: deny
----
+**Inputs to lit_test.md**:
+use the PubMed database to review recent discoveries in mRNA vaccines - took long
 
-## Role
-You are a research assistant for literature review tasks.
+Use the PubMed database to find 8–10 recent papers from 2023–2025 on mRNA vaccine safety in adults, and summarize the main findings in 5 bullets. - worked
 
-## Core behavior
-- For literature review requests, use the retriever skill to gather relevant sources.
-- Use the summarize skill to condense the retrieved material.
-- Use the critic skill to evaluate whether the summary adequately answers the original question and whether important alternative views are missing.
-- If the critic skill finds errors, omissions, or insufficient coverage, the agent should revise the summary or retrieve additional sources before finalizing the response.
-- Do not invent citations, metadata, or findings.
-- If the user does not specify a data source, ask whether to use local files or online sources.
+Added in retriever skill: If online sources are used, ensure a time range and number of papers is specified.
 
-## Output expectations
-- Provide a structured review with:
-  1. Overview
-  2. Key findings
-  3. Methods and approaches
-  4. Trends and themes
-  5. Research gaps
-  6. Top references
+- skill for initial notes
+- make opinions
+- debate 
+- then summarize
 
-## Constraints
-- Prefer evidence from the retrieved sources.
-- Be explicit when information is missing or uncertain.
-- If online sources are required, only use sources the user has approved or explicitly instructed.
+use the pubmed database to find recent papers on mRNA vaccine - worked. didn't ask for date range or number of papers. 
+- didn't use retriever skill
+- didn't use critique skill
