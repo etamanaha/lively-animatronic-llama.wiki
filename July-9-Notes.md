@@ -160,4 +160,5 @@ Agentic AI for literature reviews: The complete guide https://anara.com/blog/age
 - Make agent for literature review
 - Make agent for discussion of differing topics
 
+- edit the book rec skill to prioritize the seattle public library books
 
