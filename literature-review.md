@@ -13,3 +13,11 @@ If the skill is intended to be robust, it should:
 1. Clarify the Root: Instead of just ./, it should suggest checking the workspace root explicitly.
 2. Tooling Guidance: It mentions using a tool called query_database, but it doesn't specify where that tool is or how it is implemented (e.g., is it a Python script in the skills folder, or a built-in tool?). Since I don't have a built-in query_database tool in my toolset, I have to manually find and run scripts or read the XML files.
 In short: The instructions are a bit too generic. They assume the agent knows how to "use a local query tool" without providing the tool itself or the exact path to the script that performs the query.
+
+Agent: review PubMed data and pull out relevant articles to the desired topic and summarize. 
+skill
+- read the PubMed files
+- summarize
+- critique -> go back to summarize
+
+Output: summary on topic of relevant info
