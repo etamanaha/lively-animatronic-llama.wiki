@@ -18,6 +18,7 @@ Proposed Agents and Order
 3. Synthesis: Combine the findings into a cohesive report.
 
 Please confirm if this plan meets your expectations before I proceed.
+
 -----
 Summary of Retrieved Literature on Cadmium Health Outcomes
 I have retrieved recent scientific literature on cadmium and its health outcomes. Below is a summary of the key findings from the articles:
