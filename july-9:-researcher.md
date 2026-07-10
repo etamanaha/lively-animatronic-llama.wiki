@@ -76,8 +76,8 @@ made edits to my files
 - maybe it doesn't like to be told what to do so much
 
 ---
-<mark>
-opencode -s ses_0b6b1d865ffeFGiQsYZYpmHhZ7
+
+<mark>opencode -s ses_0b6b1d865ffeFGiQsYZYpmHhZ7</mark>
 input: what are the health outcomes of caffeine?
 provided an output
 didn't produce a markdown
@@ -87,7 +87,7 @@ also inputed PFAS
 
 --
 
-opencode -s ses_0b6825c11ffepbGCRdI6fkQKkc
+<mark>opencode -s ses_0b6825c11ffepbGCRdI6fkQKkc</mark>
 input: what are the major health outcomes of ethanol?
 - i think devstral is better
 - said it couldn't download pdfs
