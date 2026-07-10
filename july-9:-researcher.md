@@ -75,3 +75,23 @@ made edits to my files
 
 - maybe it doesn't like to be told what to do so much
 
+---
+
+opencode -s ses_0b6b1d865ffeFGiQsYZYpmHhZ7
+input: what are the health outcomes of caffeine?
+provided an output
+didn't produce a markdown
+
+also inputed PFAS
+- didn't use summarize and synthesis 
+
+--
+
+input: what are the major health outcomes of ethanol?
+- i think devstral is better
+- said it couldn't download pdfs
+- I don't like the output of the summarize skill
+- only read the abstract
+- BUT got it to use agent and skills
+
+
