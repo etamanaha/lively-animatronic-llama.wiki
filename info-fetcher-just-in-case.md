@@ -50,7 +50,7 @@ List the following for each article:
 - Author(s)
 - Date
 - DOI
-- PMCID (if exists)
+- PMCID <mark>(if exists)</mark>
 - ACS style citation
 
 ## Examples
