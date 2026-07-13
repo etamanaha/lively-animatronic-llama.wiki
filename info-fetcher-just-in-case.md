@@ -67,3 +67,13 @@ Question: "What compounds inhibit EGFR and what papers discuss them?"
 
 → chembl-database
 → pubmed-database
+
+
+- Read the provided JSON file directly
+    - Output title, year, author(s), PMCID
+- Do not include references titled "From the Guest Editor"
+
+
+I asked to edit the summarize skill. i got through the info-fetcher agent part for the resercher agent.
+
+summarize and synthesize (last one I did on 7/12): opencode -s ses_0a646224bffejFo1WSHCfRy3rf
