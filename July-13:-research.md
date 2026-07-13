@@ -57,9 +57,40 @@ https://medium.com/@omeryalcin48/langgraph-notes-state-management-62ea5b5a5cdd
 
 ### Combining the two
 
-## RAG
+## RAG (retrieval augments generation)
+- framework that allows LLMs to retrieve facts from an external database before answering a question
+- augmentation: retrieved information is combined with user question and any additional context
+- instead of relying solely on pre-trained knowledge
+
+### Vector-only RAG
+- vector search over text embeddings (numerical vector representations)
+- the response's content is confined to the text fragments in the retrieved chunks -> incomplete or fragmented answers 
+- Basic RAG: based on semantic search in vector databases 
+  - fails to capture context
 
 ### GraphRAG
+https://neo4j.com/blog/genai/what-is-graphrag/
+- Uses knowledge graphs to represent and connect information to capture not only more data points but also their relationships
+- cannot explain the sources of the gathered information 
+- combines knowledge graph, vector search, and graph data science
+<img width="757" height="389" alt="Screenshot 2026-07-13 at 4 29 46 PM" src="https://github.com/user-attachments/assets/1fb6935e-5261-449c-9761-63e54796a0ec" />
+- **Advantages**: 
+  - by following relevant relationships, GraphRAG can retrieve information that may not be directly mentioned in the initial set 
+  - can filter and rank retireved info -> improves quality
+  - better explainability -> easier to trace sources
+  - can integrate structured and unstructured data
+- **Retriever types**: can be combined or sequenced
+  - listed in https://neo4j.com/blog/genai/what-is-graphrag/
+  - 
+- Lexical graph
+- Domain graph
+
+**Knowledge graph**
+https://neo4j.com/blog/genai/what-is-knowledge-graph/
+- in a RAG system, the knowledge graph serves as the flexible memory companion to the language skills of LLMs, such as summarization, translation, and extraction
+- facts and entities are represented as nodes, attributes connected with typed relationships 
+
+
 ## Tools overview
 
 ## Testing the literature-search-europepmc skill again
@@ -73,8 +104,18 @@ https://medium.com/@omeryalcin48/langgraph-notes-state-management-62ea5b5a5cdd
 **info-ftcher after python addition**: opencode -s ses_0a2768d40ffeCKxXqpslwxaD1f
 - still asks me how many references even though I specified
 - it works
-**researcher**:
+**researcher**: opencode -s ses_0a2704605ffeyBDAsk9Y32XKkk
 - still says it will use lieterature-search-europepmc
 - sumamries are still bad 
 - still downloading the full text 
-- 
+**researcher in gemma**: opencode -s ses_0a246474fffe3sR3LM0hja2V5f
+- still says it will use literature-search-europepmc
+- asks for approval after plan which devstral does not
+- i don't want to download the full text 
+- didn't save the technical and final reports as md 
+- names for the files
+- In short: Summarizing online is faster for a single paper, but for a formal research project with multiple papers and a synthesis phase, the Download $\rightarrow$ Local Process pipeline is the "gold standard" for accuracy and reproducibility.
+
+Amphetamines-and-adhd: first successful (using first 5 refrences)
+caffeine: second successful (info-fetcher uses bash)
+PFAS-gemma: successful with gemma
