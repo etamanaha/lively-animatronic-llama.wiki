@@ -1,1 +1,0 @@
-these are the notes for july 13 
