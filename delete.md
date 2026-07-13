@@ -1,1 +1,0 @@
-npx skills add https://github.com/google-deepmind/science-skills --skill literature-search-europepmc
