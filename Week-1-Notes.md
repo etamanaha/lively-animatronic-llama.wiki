@@ -1,1 +1,0 @@
-# July 13 Notes
