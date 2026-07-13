@@ -45,7 +45,7 @@ Do not perform database searches yourself. Database skills are responsible for q
 4. Do not fabricate or infer missing data.
 
 ## Output
-List the following for each article:
+<mark>Use the outputted file from the selected skill to l</mark>ist the following for each article:
 - Title
 - Author(s)
 - Date
