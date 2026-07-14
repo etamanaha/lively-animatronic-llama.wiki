@@ -85,11 +85,19 @@ https://neo4j.com/blog/genai/what-is-graphrag/
 - Lexical graph
 - Domain graph
 
+**How to make a GraphRAG**
+
 **Knowledge graph**
 https://neo4j.com/blog/genai/what-is-knowledge-graph/
 - in a RAG system, the knowledge graph serves as the flexible memory companion to the language skills of LLMs, such as summarization, translation, and extraction
 - facts and entities are represented as nodes, attributes connected with typed relationships 
+- typically stored in a graph database, which natively stores the relationships between data entities
+- entities can represent objects, events, situations, or concepts 
+- the relationships between these entities capture the context and meaning of how they are connected
+- stores data, relationships, and <mark>organizing principles</mark>
 
+**How they work**: https://neo4j.com/blog/genai/what-is-knowledge-graph/
+- 
 
 ## Tools overview
 
