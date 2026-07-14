@@ -97,7 +97,15 @@ https://neo4j.com/blog/genai/what-is-knowledge-graph/
 - stores data, relationships, and <mark>organizing principles</mark>
 
 **How they work**: https://neo4j.com/blog/genai/what-is-knowledge-graph/
-- 
+- **Nodes** (aka vertices): denote and store details about entities
+  - Each node as at least 1 label to identify the **node type** and may have at 1 or more **properties** (attributes)
+- **Entity**: people, place, object, institution
+- **Relationships (aka edges)**: link two nodes together 
+  - show how entities are related 
+  - each relationship has a label identifying the **relationship type** and may hvae 1 or more **properties**
+  - e-commerce knowledge graph ex: nodes represent entities such as people, products, and orders. There's a "placed order" relationship between the customer and order nodes 
+- **Organizing principle(s)**: framework or schema that organizes nodes and relationships according to fundamental concepts
+
 
 ## Tools overview
 
