@@ -71,6 +71,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC12656225/
 - "GNNs can effectively extract features from molecular graph structures"
   - exisitng GNN models focus on structual feature learning and do not capture complex relationships -> not generalizable 
 - "KGs can effectively integrate heterogeneous biological information from multiple sources -> providing richer semantic context and structured prior knowledge"
+- The KG provides biological context, and the GNN learns from that graph context to improve toxicity prediction.
 
 ### Construction of the Toxicological Knowledge Graph ToxKG
 - **knowledge graph**
