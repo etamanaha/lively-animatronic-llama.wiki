@@ -62,7 +62,6 @@ Current public toxicity datasets can be divided into 4 parts
   - **undirected graph representation**: the edges between nodes have no specific direction
 - **message-passing**: delivers messages between nodes -> hidden states of nodes and updated -> final graph embedding
 
-
 ---
 
 ## Graph Neural Network-Based Toxicity Prediction by Integrating Molecular Fingerprints and Knowledge Graph Features 
@@ -74,8 +73,11 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC12656225/
 - "KGs can effectively integrate heterogeneous biological information from multiple sources -> providing richer semantic context and structured prior knowledge"
 
 ### Construction of the Toxicological Knowledge Graph ToxKG
+- **knowledge graph**
+- **heterogeneous graph**: graph with multiple node types and multiple edge or relationship types 
+- **homogeneous graph**: graph with one 
 - constructed a toxicological knowledge graph (ToxKG)
-  - **heterogeneous graph models**
+  - **heterogeneous graph model**  because it contains different entity types (e.g. chemicals, genes)
   - based on ComptoxAI knowledge graph https://pubs.acs.org/doi/10.1021/acs.chemrestox.2c00074
     - imported data into a Neo4j graph database
     - converted to PubChem CIDs
@@ -85,7 +87,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC12656225/
 - **node types**: chemical, gene, pathway 
 
 ### Construction of Node and Edge Feature Matrices
-- **GNN Models**
+- **GNN Models**: neural-network model designed to learn from graph-structured data 
   - **Homogeneous graphs**: using molecular fingerprints -> can noot distinguish between different types of relationships
     - Graph Convolutional Network (GCN)
     - Graph Attention Network (GAT)
