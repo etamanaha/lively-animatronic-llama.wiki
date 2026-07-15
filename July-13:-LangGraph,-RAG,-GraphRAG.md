@@ -113,17 +113,21 @@ https://neo4j.com/blog/genai/what-is-knowledge-graph/
 **in build***: opencode -s ses_0a2ca65ceffefYKIb7g1cmVeBw
 - amphetamines and adhd
 - the 10 references match
+
 **in info-fetcher**: opencode -s ses_0a2adf11fffeVvbWnLbc20zswG
 - gave the the incorrect references and more than the amoutn in the json
 - opencode -s ses_0a291c744ffeFx1IQf9BSwi1Og: go 9 refrences correct
 - opencode -s ses_0a2865b87ffeTT7EzeQ1fZOSEA
+
 **info-ftcher after python addition**: opencode -s ses_0a2768d40ffeCKxXqpslwxaD1f
 - still asks me how many references even though I specified
 - it works
+
 **researcher**: opencode -s ses_0a2704605ffeyBDAsk9Y32XKkk
 - still says it will use lieterature-search-europepmc
 - sumamries are still bad 
 - still downloading the full text 
+
 **researcher in gemma**: opencode -s ses_0a246474fffe3sR3LM0hja2V5f
 - still says it will use literature-search-europepmc
 - asks for approval after plan which devstral does not
