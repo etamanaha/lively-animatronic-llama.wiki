@@ -1,5 +1,7 @@
 # Opencode stuff
 
+change all PMCIDs to DOI
+
 BEFORE YOU RUN THE RESEARCHER AGENT:
 - check it to go through the files again
 - does the README.md file in the research_project_template folder need changes? don't edit the file
